@@ -1,0 +1,82 @@
+{
+  "name": "thu3",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Thêm lật ngang với xác suất 0,5 để mô hình nhận ra xe và người ở cả hai phía của khung hình.",
+    "real": 1,
+    "synth": {
+      "count": 100,
+      "night": 0
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "cpu",
+  "train_seconds": 577,
+  "labels": "fc4a76c6a6f9",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 15,
+        "tp": 4,
+        "fp": 5,
+        "ap50": 26.2,
+        "recall": 26.7,
+        "precision": 44.4
+      },
+      "car": {
+        "support": 80,
+        "tp": 57,
+        "fp": 12,
+        "ap50": 82.8,
+        "recall": 71.2,
+        "precision": 82.6
+      },
+      "all": {
+        "support": 95,
+        "tp": 61,
+        "fp": 17,
+        "ap50": 54.5,
+        "recall": 64.2,
+        "precision": 78.2
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 2,
+        "ap50": 95.7,
+        "recall": 92.3,
+        "precision": 92.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 95.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 3,
+        "ap50": 97.8,
+        "recall": 95.8,
+        "precision": 93.9
+      }
+    }
+  }
+}

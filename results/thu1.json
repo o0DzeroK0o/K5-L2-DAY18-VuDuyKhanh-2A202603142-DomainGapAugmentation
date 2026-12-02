@@ -1,0 +1,80 @@
+{
+  "name": "thu1",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Trộn 200 ảnh CARLA ban ngày để bổ sung ví dụ xe và người, dự kiến tăng AP50 trên ảnh thật.",
+    "real": 1,
+    "synth": {
+      "count": 200,
+      "night": 0
+    },
+    "augment": {},
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 0
+  },
+  "device": "cpu",
+  "train_seconds": 712,
+  "labels": "fc4a76c6a6f9",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 15,
+        "tp": 4,
+        "fp": 5,
+        "ap50": 29.4,
+        "recall": 26.7,
+        "precision": 44.4
+      },
+      "car": {
+        "support": 80,
+        "tp": 57,
+        "fp": 13,
+        "ap50": 81.5,
+        "recall": 71.2,
+        "precision": 81.4
+      },
+      "all": {
+        "support": 95,
+        "tp": 61,
+        "fp": 18,
+        "ap50": 55.5,
+        "recall": 64.2,
+        "precision": 77.2
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 1,
+        "ap50": 95.9,
+        "recall": 92.3,
+        "precision": 96.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 1,
+        "ap50": 98.0,
+        "recall": 95.8,
+        "precision": 97.9
+      }
+    }
+  }
+}

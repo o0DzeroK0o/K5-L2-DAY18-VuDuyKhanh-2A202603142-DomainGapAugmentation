@@ -1,0 +1,10 @@
+{
+  "note": "Trộn 200 ảnh CARLA ban ngày để bổ sung ví dụ xe và người, dự kiến tăng AP50 trên ảnh thật.",
+  "real": 1,
+  "synth": {"count": 200,"night": 0},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
